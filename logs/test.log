@@ -1,0 +1,13 @@
+INFO     TalentoTech:test_api_reqres.py:12 Status code: 200
+INFO     TalentoTech:test_api_reqres.py:23 Status code: 201
+INFO     TalentoTech:test_api_reqres.py:33 Status code: 204
+INFO     TalentoTech:test_login.py:8 Completando con los datos de usuario
+INFO     TalentoTech:test_login.py:14 Verificando redireccionamiento dentro de la página
+INFO     TalentoTech:test_login.py:16 Test de login válido completado con éxito
+INFO     TalentoTech:test_login.py:8 Completando con los datos de usuario
+INFO     TalentoTech:test_login.py:20 Test de login inválido completado con éxito
+INFO     TalentoTech:test_login.py:8 Completando con los datos de usuario
+INFO     TalentoTech:test_login.py:14 Verificando redireccionamiento dentro de la página
+INFO     TalentoTech:test_login.py:16 Test de login válido completado con éxito
+INFO     TalentoTech:test_login.py:8 Completando con los datos de usuario
+INFO     TalentoTech:test_login.py:20 Test de login inválido completado con éxito
