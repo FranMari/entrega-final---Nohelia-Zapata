@@ -1,0 +1,58 @@
+2025-12-14 22:31:20 INFO TalentoTech: Realizando la solicitud GET a https://reqres.in/api/users/2
+2025-12-14 22:31:21 INFO TalentoTech: Status code: 200
+2025-12-14 22:31:21 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-14 22:31:21 INFO TalentoTech: Realizando la solicitud POST a https://reqres.in/api/users con payload {'name': 'Jose', 'job': 'Profesor'}
+2025-12-14 22:31:22 INFO TalentoTech: Realizando la solicitud DELETE a https://reqres.in/api/users/2
+2025-12-14 22:32:13 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:32:14 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 22:32:14 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 22:32:19 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:32:19 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 22:32:24 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:32:24 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 22:32:24 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 22:32:29 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:32:29 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 22:48:36 INFO TalentoTech: Realizando la solicitud GET a https://reqres.in/api/users/2
+2025-12-14 22:48:37 INFO TalentoTech: Status code: 403
+2025-12-14 22:48:37 INFO TalentoTech: Realizando la solicitud POST a https://reqres.in/api/users con payload {'name': 'Nohelia', 'job': 'Estudiante'}
+2025-12-14 22:48:37 INFO TalentoTech: Realizando la solicitud DELETE a https://reqres.in/api/users/2
+2025-12-14 22:49:36 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:49:36 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 22:49:36 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 22:49:41 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:49:41 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 22:49:46 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:49:46 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 22:49:46 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 22:49:51 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 22:49:51 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 23:02:10 INFO TalentoTech: Realizando la solicitud GET a https://reqres.in/api/users/2
+2025-12-14 23:02:11 INFO TalentoTech: Status code: 403
+2025-12-14 23:02:11 INFO TalentoTech: Realizando la solicitud POST a https://reqres.in/api/users con payload {'name': 'Nohelia', 'job': 'Estudiante'}
+2025-12-14 23:02:11 INFO TalentoTech: Status code: 403
+2025-12-14 23:02:11 INFO TalentoTech: Realizando la solicitud DELETE a https://reqres.in/api/users/2
+2025-12-14 23:02:12 INFO TalentoTech: Status code: 403
+2025-12-14 23:03:09 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:03:10 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 23:03:10 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 23:03:15 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:03:15 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 23:03:20 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:03:20 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 23:03:20 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 23:03:25 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:03:26 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 23:08:38 INFO TalentoTech: Status code: 200
+2025-12-14 23:08:38 INFO TalentoTech: Status code: 201
+2025-12-14 23:08:38 INFO TalentoTech: Status code: 204
+2025-12-14 23:09:37 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:09:37 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 23:09:37 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 23:09:42 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:09:43 INFO TalentoTech: Test de login inválido completado con éxito
+2025-12-14 23:09:48 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:09:48 INFO TalentoTech: Verificando redireccionamiento dentro de la página
+2025-12-14 23:09:48 INFO TalentoTech: Test de login válido completado con éxito
+2025-12-14 23:09:53 INFO TalentoTech: Completando con los datos de usuario
+2025-12-14 23:09:53 INFO TalentoTech: Test de login inválido completado con éxito
